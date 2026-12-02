@@ -602,7 +602,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #0057d9; outline-offs
 </div>
 <!-- 02 -->
 <div class="project-card" data-project="02">
-<a aria-label="Open MPU6050 Motion Controller → ROS2" class="project-cover project-cover-link" href="/projects/mpu6050-ros2"><video id="mpu6050-preview" src="videos/MPU6050ROS.mp4" preload="metadata" muted loop playsinline aria-hidden="true"></video></a>
+<a aria-label="Open MPU6050 Motion Controller → ROS2" class="project-cover project-cover-link" href="/projects/mpu6050-ros2"><video class="project-preview" src="videos/MPU6050ROS.mp4" preload="metadata" muted loop playsinline aria-hidden="true"></video></a>
 <h3 class="project-title"><a class="project-title-link" href="/projects/mpu6050-ros2">MPU6050 Gyroscopic Controller</a></h3><p class="project-desc">Translating MPU6050 sensor data from ESP32 into quaternions for motion control using ROS2 middleware and Rviz</p>
 
 </div>
@@ -628,6 +628,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid #0057d9; outline-offs
 <div class="project-card" data-project="06">
 <a aria-label="Open Lathe1" class="project-cover project-cover-link" href="/projects/lathe1"><img alt="Lathe1 robot and lathe simulation" src="images/latheproject.png"/></a>
 <h3 class="project-title"><a class="project-title-link" href="/projects/lathe1">Lathe Automation</a></h3><p class="project-desc">Pick-and-place machining sequence for lathe operation using ABB IRB4600 robotic arm programmed and simulated in RobotStudio</p>
+</div>
+<!-- 07 -->
+<div class="project-card" data-project="07">
+<a aria-label="Open FPGA Vending Machine" class="project-cover project-cover-link" href="/projects/fpga-vending-machine"><video class="project-preview" src="videos/fpga-vending-machine.mp4" preload="metadata" muted loop playsinline aria-hidden="true"></video></a>
+<h3 class="project-title"><a class="project-title-link" href="/projects/fpga-vending-machine">FPGA Vending Machine</a></h3>
 </div>
 </div>
 <a class="archive-link" href="/project.html?view=archive">Archive</a>
@@ -704,17 +709,19 @@ a:focus-visible, button:focus-visible { outline: 2px solid #0057d9; outline-offs
 </div>
 </footer><script>
 (function () {
-  const mpuPreview = document.getElementById('mpu6050-preview');
-  const mpuCard = mpuPreview.closest('.project-card');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  mpuCard.addEventListener('pointerenter', (event) => {
-    if (event.pointerType === 'touch' || reducedMotion.matches) return;
-    mpuPreview.play().catch(() => {});
-  });
+  document.querySelectorAll('.project-preview').forEach((preview) => {
+    const card = preview.closest('.project-card');
 
-  mpuCard.addEventListener('pointerleave', () => {
-    mpuPreview.pause();
+    card.addEventListener('pointerenter', (event) => {
+      if (event.pointerType === 'touch' || reducedMotion.matches) return;
+      preview.play().catch(() => {});
+    });
+
+    card.addEventListener('pointerleave', () => {
+      preview.pause();
+    });
   });
 
   const mediaItems = [
