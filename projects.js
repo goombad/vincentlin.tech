@@ -18,6 +18,9 @@ window.PROJECTS = {
     "title": "FPGA Vending Machine",
     "description": "",
     "date": "",
+    "system": "Terasic DE0-CV and Altera Cyclone V FPGA",
+    "toolchain": "Intel Quartus Prime",
+    "role": "[placeholder]",
     "cover": {
       "type": "video",
       "src": "videos/fpga-vending-machine.mp4"
