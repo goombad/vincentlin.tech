@@ -2,7 +2,7 @@ window.PROJECTS = {
   "lifestory": {
     "archived": false,
     "title": "LifeStory - Memory Record Player",
-    "system": "ESP32-S3 CAM \u00b7 DINOv2 \u00b7 ORB",
+    "system": "ESP32-S3 CAM, DINOv2, ORB",
     "toolchain": "Python, Arduino IDE, OpenCV",
     "role": "Embedded Software Engineer",
     "description": "UncommonHacks \u002726 1st Place Winner using both Meta\u0027s DINOv2 embedding model and ORB feature matching algorithm.",
@@ -30,6 +30,9 @@ window.PROJECTS = {
   "mpu6050-ros2": {
     "archived": false,
     "title": "MPU6050 Gyroscopic Controller",
+    "system": "ESP32-S3 CAM, MPU6050 I2C",
+    "toolchain": "PlatformIO, micro-ros/ROS2, RViz2, rclpy",
+    "role": "Embedded Software Engineer",
     "description": "Translating MPU6050 sensor data from ESP32 into quaternions for motion control using ROS2 middleware and Rviz",
     "date": "2026",
     "cover": {
@@ -42,6 +45,9 @@ window.PROJECTS = {
   "sisyphus-table": {
     "archived": false,
     "title": "Polar CNC Sisyphus Table",
+    "system": "Arduino Nano, NEMA17 + A4988 Driver, GT2 Belt System",
+    "toolchain": "C++, NumPy, CirkitDesigner",
+    "role": "Mechatronics Engineer",
     "description": "Self-drawing sand table with custom SVG slicer and 2-axis Polar CNC built using 27:1 NEMA17\u0027s, GT2 carriage system, and programmed with Python and C++",
     "date": "MAR 2026 - PRESENT",
     "cover": {
@@ -68,6 +74,9 @@ window.PROJECTS = {
   "blast-gate-network": {
     "archived": false,
     "title": "Automated Blast Gate Network",
+    "system": "Arduino Nano, L298N H-Bridge, DC Linear Actuator with Potentiometer, Raspberry Pi",
+    "toolchain": "Arduino IDE, UART, C++, Python",
+    "role": "Electrical/Embedded Systems Lead",
     "description": "Smart vacuum control system integrated with ID access using IoT sensors, DC actuators, and Nano-Raspberry Pi chain",
     "date": "JAN - MAY 2026",
     "cover": {
@@ -96,6 +105,9 @@ window.PROJECTS = {
   "conveyor-system": {
     "archived": false,
     "title": "Conveyor System",
+    "system": "CompactLogix 5380",
+    "toolchain": "Studio 5000",
+    "role": "Controls Engineer",
     "description": "Fully defined automatic conveyor PLC project using Studio 5000 and CompactLogix 5380",
     "date": "",
     "type": "RMET-340",
