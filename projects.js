@@ -21,7 +21,8 @@ window.PROJECTS = {
     "cover": {
       "type": "video",
       "src": "videos/fpga-vending-machine.mp4"
-    }
+    },
+    "bodyHtml": "<div class=\"modal-section\">\n<h4>PAYMENT DEMOS</h4>\n<figure class=\"modal-figure\"><video controls playsinline preload=\"none\" aria-label=\"Exact payment\"><source src=\"videos/Vending%20Machine%20Exact%20Payment.mp4\" type=\"video/mp4\"/><a href=\"videos/Vending%20Machine%20Exact%20Payment.mp4\">Download video</a></video><figcaption>Exact payment</figcaption></figure>\n<figure class=\"modal-figure\"><video controls playsinline preload=\"none\" aria-label=\"Insufficient payment &mdash; money returned\"><source src=\"videos/Vending%20Machine%20Return%20Money.mp4\" type=\"video/mp4\"/><a href=\"videos/Vending%20Machine%20Return%20Money.mp4\">Download video</a></video><figcaption>Insufficient payment - money returned</figcaption></figure>\n</div>"
   },
   "mpu6050-ros2": {
     "archived": false,
