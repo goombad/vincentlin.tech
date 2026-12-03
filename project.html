@@ -200,6 +200,13 @@ nav {
 .detail-feature model-viewer { min-height: 520px; }
 .modal-figure { margin: 18px 0 0; min-width: 0; }
 .modal-figure img, .modal-figure video { width: 100%; height: auto; display: block; }
+.project-content:has(.project-demo-video) { max-width: none; }
+.modal-figure .project-demo-video {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border-radius: 20px;
+  background: #101010;
+}
 .modal-figure-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .modal-figure figcaption { margin-top: 8px; color: #777; font-size: 12px; }
 
@@ -208,6 +215,7 @@ nav {
   .project-page { padding-top: 30px; }
   .project-meta { grid-template-columns: 1fr; gap: 18px; }
   .project-cover { aspect-ratio: 4 / 3; margin-top: 36px; }
+  .modal-figure .project-demo-video { aspect-ratio: 4 / 3; }
   .project-content { padding-top: 32px; overflow-wrap: anywhere; }
   .project-header { padding-bottom: 28px; }
   .project-title { font-size: clamp(32px, 7vw, 48px); line-height: 1.1; overflow-wrap: anywhere; }

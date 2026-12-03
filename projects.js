@@ -2,6 +2,9 @@ window.PROJECTS = {
   "lifestory": {
     "archived": false,
     "title": "LifeStory - Memory Record Player",
+    "system": "ESP32-S3 CAM \u00b7 DINOv2 \u00b7 ORB",
+    "toolchain": "Python, Arduino IDE, OpenCV",
+    "role": "Embedded Software Engineer",
     "description": "UncommonHacks \u002726 1st Place Winner using both Meta\u0027s DINOv2 embedding model and ORB feature matching algorithm.",
     "date": "MAY 2026",
     "cover": {
@@ -22,7 +25,7 @@ window.PROJECTS = {
       "type": "video",
       "src": "videos/fpga-vending-machine.mp4"
     },
-    "bodyHtml": "<div class=\"modal-section\">\n<h4>PAYMENT DEMOS</h4>\n<figure class=\"modal-figure\"><video controls playsinline preload=\"none\" aria-label=\"Exact payment\"><source src=\"videos/Vending%20Machine%20Exact%20Payment.mp4\" type=\"video/mp4\"/><a href=\"videos/Vending%20Machine%20Exact%20Payment.mp4\">Download video</a></video><figcaption>Exact payment</figcaption></figure>\n<figure class=\"modal-figure\"><video controls playsinline preload=\"none\" aria-label=\"Insufficient payment &mdash; money returned\"><source src=\"videos/Vending%20Machine%20Return%20Money.mp4\" type=\"video/mp4\"/><a href=\"videos/Vending%20Machine%20Return%20Money.mp4\">Download video</a></video><figcaption>Insufficient payment - money returned</figcaption></figure>\n</div>"
+    "bodyHtml": "<div class=\"modal-section\">\n<h4>PAYMENT DEMOS</h4>\n<figure class=\"modal-figure\"><video class=\"project-demo-video\" controls playsinline preload=\"none\" aria-label=\"Exact payment\"><source src=\"videos/Vending%20Machine%20Exact%20Payment.mp4\" type=\"video/mp4\"/><a href=\"videos/Vending%20Machine%20Exact%20Payment.mp4\">Download video</a></video><figcaption>Exact payment</figcaption></figure>\n<figure class=\"modal-figure\"><video class=\"project-demo-video\" controls playsinline preload=\"none\" aria-label=\"Insufficient payment &mdash; money returned\"><source src=\"videos/Vending%20Machine%20Return%20Money.mp4\" type=\"video/mp4\"/><a href=\"videos/Vending%20Machine%20Return%20Money.mp4\">Download video</a></video><figcaption>Insufficient payment - money returned</figcaption></figure>\n</div>"
   },
   "mpu6050-ros2": {
     "archived": false,
