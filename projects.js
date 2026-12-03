@@ -18,11 +18,11 @@ window.PROJECTS = {
   },
   "fpga-vending-machine": { 
     "archived": false,
-    "title": "FPGA Vending Machine",
+    "title": "FPGA Soda Vending Machine",
     "system": "Terasic DE0-CV Dev Board, Altera Cyclone V FPGA",
     "toolchain": "Intel Quartus Prime, ModelSim",
     "role": "FPGA Development Engineer",
-    "description": "",
+    "description": "Moore FSM-driven vending machine on a DE0-CV FPGA dev board designed using VHDL, synthesized in Quartus, and verified in ModelSim",
     "date": "",
     "cover": {
       "type": "video",
